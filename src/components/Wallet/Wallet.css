@@ -1,0 +1,107 @@
+body .wallet-btn {
+    background-color: #368ccd;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: "Roboto-Bold";
+    font-size: 20px;
+}
+.table-responsive .ecommerce-analytics-table {
+    background: #368ccd;
+    color: #fff;
+    margin-top: 30px;
+    border-radius: 12px;
+    padding: 0px 32px;
+}
+.ecommerce-analytics-table th:first-child {
+    font-size: 20px;
+    line-height: 26px;
+    text-align: left;
+    padding: 20px 0px 10px 33px;
+}
+.ecommerce-analytics-table tbody tr td:first-child {
+    padding-left: 30px;
+}
+.ecommerce-analytics-table tbody .first-row td {
+    font-family: "Roboto-Regular";
+    font-size: 16px;
+    padding-top: 8px;
+}
+.ecommerce-analytics-table tbody tr td {
+    font-size: 36px;
+    font-family: "Roboto-Medium";
+}
+.table-responsive .ecommerce-withdraw-table {
+    background: #368ccd;
+    color: #fff;
+    margin-top: 30px;
+    border-radius: 12px;
+    padding: 10px 20px;
+}
+.WalletTabs .nav-tabs {
+    border-bottom: none;
+}
+.available-balance {
+    padding-top: 22px;
+    padding-bottom: 10px;
+}
+/* wallet-modle */
+.wallet-modle-heading{
+    display: contents;
+    font-weight: 500;
+    font-size: 14px;
+}
+.WalletModel-wrapper .modal-footer .setting-panel-mdbtn{
+    background: #f36f23;
+    color: white;
+}
+.WalletModel-wrapper .btn-main:focus, .btn-main:hover {
+    background-color: #04abf2 !important;
+    color: #fff !important;
+}
+.modal-footer .btn-main {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.42857143;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    -ms-touch-action: manipulation;
+    touch-action: manipulation;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: #f36f23;
+    color: white;
+}
+.modle-body-content .row{
+    align-items: center;
+}
+.form-group-box-heading{
+    margin: 5px 0 5px 0;
+    font-size: 14px;
+}
+.modle-body-content input{
+    border: 2px solid #e6e6e6;
+    height: 40px!important;
+    line-height: 14px;
+    padding-left: 15px;
+    transition: all .1s ease-in-out;
+    box-shadow: none;
+    border-radius: 0px;
+}
+.WalletModel-box .modal-dialog {
+    width: 600px;
+    margin: 0 auto;
+}
+#Withdrawal-modal  .form-group .form-check input{
+    height: 20px !important;
+}
+/* wallet-modle */
